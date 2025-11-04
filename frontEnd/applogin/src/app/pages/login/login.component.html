@@ -1,0 +1,45 @@
+
+<div class="login-background">
+
+  <div class="card-container">
+    
+    <mat-card class="form-login">
+      
+      <div class="div-logo">
+        <img src="assets/img/PixelCoreLogo.png" alt="logo" class="img-logo">
+      </div>
+    
+      <div class="login-date">     
+        <div>
+        <mat-card-actions>
+          <mat-card-title class="title-login">INICIAR SESION</mat-card-title>
+        </mat-card-actions>
+        
+        </div>
+      
+        <mat-card-content>
+          <form class="form-custom form-date" [formGroup]="formLogin">
+            <mat-form-field class="example-full-width">
+              <mat-label>Correo</mat-label>
+              <input matInput formControlName="correo">
+            </mat-form-field>
+            
+            <mat-form-field class="example-full-width">
+              <mat-label>Contraseña</mat-label>
+              <input matInput [type]="hide ? 'password' : 'text'" formControlName="clave">
+              <button mat-icon-button matSuffix (click)="hide = !hide" [attr.aria-label]="'Mostrar/ocultar contraseña'" [attr.aria-pressed]="!hide">
+                <mat-icon>{{hide ? 'visibility_off' : 'visibility'}}</mat-icon>
+              </button> 
+            </mat-form-field>
+            
+            <div >
+              <button mat-flat-button color="primary" (click)="iniciarSesion()">Iniciar Sesion</button>
+            </div>
+          </form>
+        </mat-card-content>
+      </div>
+
+    </mat-card>
+
+  </div>
+</div>

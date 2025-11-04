@@ -1,0 +1,142 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.title-producto{
+  color: aliceblue;
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+.btn-crearProducto{
+  width: 90%;
+  display: flex;
+  
+}
+.btn-Producto{
+  background-color: #05b449 !important;
+  padding: 0.3rem;
+  margin-bottom: 0.5rem;
+  color: antiquewhite !important;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.padding-top-navbar {
+  padding-top: 70px; 
+  width: 100%;
+  min-height: 100vh;
+  background-color: #18142f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+.shear-producto{
+  width: 90%;
+  margin-bottom: 8px;
+  padding-bottom: 0 !important;
+
+}
+.table-producto{
+  width: 90%;
+  
+}
+
+/* cambiar color oscuro a la tabla de productos.---------------------------------*/
+::ng-deep .dark-header-table .mat-mdc-header-cell {
+  background-color: #2c2c2c !important;
+  color: #ffffff !important;
+  font-weight: bold;
+  text-align: center;
+}
+::ng-deep .dark-header-table .mat-mdc-cell {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  text-align: center;
+}
+::ng-deep .dark-header-table .mat-mdc-row:hover .mat-mdc-cell {
+  background-color: #333333 !important;
+}
+
+
+/* Paginator container---------------------------------------------------------- */
+::ng-deep .mat-mdc-paginator {
+  background-color: #2c2c2c !important; /* fondo oscuro */
+  color: #ffffff !important;            /* texto principal */
+}
+
+/* Etiqueta de rango (ej. 1-5 of 20) */
+::ng-deep .mat-mdc-paginator .mat-mdc-paginator-range-label {
+  color: #ffffff !important;
+}
+
+/* Botones (Primero, Anterior, Siguiente, Último) */
+::ng-deep .mat-mdc-paginator .mat-mdc-icon-button {
+  color: #ffffff !important;
+}
+
+/* Hover en botones */
+::ng-deep .mat-mdc-paginator .mat-mdc-icon-button:hover {
+  background-color: #444444 !important;
+}
+::ng-deep .shear-usuario .mat-mdc-form-field-label {
+  color: #bbbbbb !important; /* color del label "Buscar" */
+}
+
+/* Contenedor del input */
+::ng-deep .shear-producto .mat-mdc-text-field {
+  background-color: #1e1e1e !important; /* fondo oscuro */
+  border-radius: 8px;
+}
+
+
+/* Estilos oscuros para el buscador -----------------------------------------------*/
+::ng-deep .shear-producto.mat-mdc-form-field {
+  background-color: #1e1e1e !important;
+  border-radius: 8px;
+  color: #ffffff !important;
+}
+
+::ng-deep .shear-producto .mat-mdc-text-field-wrapper {
+  background-color: #3d454f !important;
+  color: #ffffff !important;
+  border-radius: 8px;
+}
+
+::ng-deep .shear-producto .mat-mdc-form-field-label {
+  color: #bbbbbb !important; /* color del label "Filter" */
+}
+
+::ng-deep .shear-producto input.mat-mdc-input-element {
+  color: #ffffff !important;   /* texto que escribes */
+}
+.shear-producto input::placeholder {
+  color: #8a8a8a; 
+  
+}
+
+/* -------Quitar el espacio debajo del mat-form-field ---------------------------------*/
+::ng-deep .mat-mdc-form-field-subscript-wrapper {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+::ng-deep .shear-producto .mdc-floating-label {
+  color: #ffffff !important;
+}
+
+.text-center{
+  text-align: center;
+}
+.mat-header-cell{
+  text-align: center;
+}
+.example-flex-container{
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}

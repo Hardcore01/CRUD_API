@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #092518;
+}
+.login-background {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.login-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 110%; /* un poco más grande para que el zoom no muestre bordes */
+  height: 110%;
+  background-image: url('/assets/img/loginPc.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+  animation: zoom 15s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+.card-container {
+  z-index: 1;
+  position: relative;
+}
+@keyframes zoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+.title-login{
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.card-container{
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-login{
+    width: 500px;
+    background-color:#003715;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    border: #01090f solid 1px;
+    opacity: .9;
+}
+.div-logo{
+    width: 10rem;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.img-logo{
+    width: 80%;
+}
+.example-full-width{
+    width: 100%;
+}
+.login-date{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-date{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+mat-form-field{
+    width: 100%;
+}
+input{
+    width: 100%;
+    border: none;
+}
+
+@media(max-width:500px){
+    .form-login{
+        width: 300px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .img-logo{
+        padding-top: 1rem;
+    }
+}
+@media (max-width: 500px) {
+  .login-background::before {
+    background-image: url('/assets/img/loginMobile.jpg');
+  }
+}

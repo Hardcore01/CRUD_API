@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\models\\logincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:models\\logincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|c:\\users\\hnlop\\onedrive\\escritorio\\angular-csharp\\login-credenciales\\backend\\login\\models\\dtos\\productosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F55CF8CA-789D-4DF8-84B3-4074B1B3658E}|login.csproj|solutionrelative:models\\dtos\\productosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\Producto.cs",
+              "RelativeToolTip": "Models\\Producto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:45:35.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:45:16.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginContext.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\LoginContext.cs",
+              "RelativeDocumentMoniker": "Models\\LoginContext.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\LoginContext.cs",
+              "RelativeToolTip": "Models\\LoginContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:45:09.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:44:43.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\DTOs\\ProductosDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ProductosDTO.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Models\\DTOs\\ProductosDTO.cs",
+              "RelativeToolTip": "Models\\DTOs\\ProductosDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T15:02:18.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:59:49.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Controllers\\ProductoController.cs",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAcwIgAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T23:44:56.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\hnlop\\OneDrive\\Escritorio\\Angular-CSharp\\Login-Credenciales\\backEnd\\login\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "Controllers\\AccesoController.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAQwJ8AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T20:45:41.964Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

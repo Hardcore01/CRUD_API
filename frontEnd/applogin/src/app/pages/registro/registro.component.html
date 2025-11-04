@@ -1,0 +1,34 @@
+<div class="card-container padding-top-navbar">
+
+    
+    <mat-card class="card-crear-usuario">
+    
+      <mat-card-content > 
+        <form class="form-custom form-crear-usuario" [formGroup]="form" class="form-crear-usuario">
+
+          <mat-form-field class="example-full-width input">
+            <mat-label>Nombre</mat-label>
+            <input matInput formControlName="nombre">
+          </mat-form-field>
+ 
+          <mat-form-field class="example-full-width input">
+            <mat-label>Correo</mat-label>
+            <input matInput formControlName="correo">
+          </mat-form-field>
+  
+          <mat-form-field class="example-full-width input" *ngIf="!modoEditar">
+            <mat-label>Contraseña</mat-label>
+            <input matInput type="password" formControlName="clave">
+          </mat-form-field>
+  
+          <div class="flex">
+            <button mat-flat-button class="color-btn" type="submit" > {{ modoEditar ? 'Actualizar Usuario' : 'Crear Usuario' }}</button>
+            <button mat-flat-button color="warn" (click)="volver()">VOLVER</button>
+          </div>
+
+        </form> 
+      </mat-card-content>
+  
+    </mat-card>
+  
+  </div>

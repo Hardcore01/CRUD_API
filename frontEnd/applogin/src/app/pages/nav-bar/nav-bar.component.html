@@ -1,0 +1,43 @@
+<nav class="navbar navbar-expand-md navbar-dark  fixed-top p-3 nav-bar">
+  <div class="container-fluid ">
+    
+    <a class="navbar-brand nav-logo" routerLink="/inicio">
+      <img src="assets/img/PixelCoreLogo.png" alt="" class="logo">
+    </a>
+      
+    <button class="navbar-toggler bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse w-100 nav-bar-btn" id="navbarNavDropdown">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item text-center">
+          <button type="button" class="btn mx-3 show" routerLink="/inicio" routerLinkActive="active" (click)="collapseNavbar()">INICIO</button>
+        </li>
+        <li class="nav-item text-center">
+          <button type="button" class="btn  mx-3" routerLink="/productos" routerLinkActive="active" (click)="collapseNavbar()">PRODUCTOS</button>
+        </li>
+        <li class="nav-item text-center">
+          <button type="button" class="btn  mx-3" routerLink="/registro" routerLinkActive="active" (click)="collapseNavbar()">REGISTRO</button>
+        </li>
+        <li class="nav-item dropdown text-center">
+          <a class="btn nav-link  dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            CONFIGURACION
+          </a>
+          <ul class="dropdown-menu bg-secondary text-center p-2">
+            <li><button type="button" class="btn btn-info mb-2 dropdown-item" routerLink="/usuarios" routerLinkActive="active" (click)="collapseNavbar()">LISTA DE USUARIOS</button></li>
+            <li><button type="button" class="btn btn-info mb-2 dropdown-item" routerLink="" routerLinkActive="active" (click)="collapseNavbar()">NUEVO PRODUCTO</button></li>
+            <li><button type="button" class="btn btn-info mb-2 dropdown-item" routerLink="" routerLinkActive="active" (click)="collapseNavbar()">NUEVO PRODUCTO</button></li>
+          </ul>
+        </li>
+        <li class="nav-item text-center li-user">
+          <button type="button" class="btn btn-sesion mx-3" routerLink="" routerLinkActive="active" (click)="logout()">CERRAR SESION</button>
+          <mat-icon>person</mat-icon>
+          <span class="name">{{nombreUsuario}}</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  

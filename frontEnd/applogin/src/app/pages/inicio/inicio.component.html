@@ -1,0 +1,56 @@
+<div class="container-inicio">
+    
+    <div class="inicio-bienvenida">
+        <div class="title">
+            <h2 class="title-bienvenida">BIENVENIDO, {{nombreUsuario}}</h2>
+            <p class="name-empresa">Pixel<span class="name">-Core</span></p>
+        </div>
+    </div>
+    
+    
+    <div class="acciones-inicio">
+        <div class="card" routerLink="/formulario">
+            <span ><mat-icon class="icon-card">add</mat-icon></span>
+            <div class="title-card">
+                <h3 class="title">crear</h3>
+                <div>agregar producto</div>
+            </div>
+        </div>
+        <div class="card" routerLink="/buacarProducto" >
+            <span><mat-icon class="icon-card">search</mat-icon></span>
+            <div class="title-card">
+                <h3 class="title">busqueda</h3>
+                <div>Buscar productos</div>
+            </div>
+        </div>        
+        <div class="card"  routerLink="/registro" >
+            <span ><mat-icon class="icon-card">add</mat-icon></span>
+            <div class="title-card">
+                <h3 class="title">crear</h3>
+                <div>agregar usuario</div>
+            </div>
+        </div>        
+        <div class="card" routerLink="/buscarUsuarios">
+            <span ><mat-icon class="icon-card">search</mat-icon></span>
+            <div class="title-card">
+                <h3 class="title">busqueda</h3>
+                <div>buscar usuarios</div>
+            </div>
+        </div>   
+    </div>
+    
+    <div class="inicio-productos">
+        <div class="card">
+            <span><mat-icon class="icon-card">add_shopping_cart</mat-icon> </span>
+            <span class="cantidad-card">{{totalProducto}}</span>
+            <div class="title-count">productos</div>
+        </div>
+        <div class="card">
+            <span><mat-icon class="icon-card">group</mat-icon> </span>
+            <span class="cantidad-card">{{totalUsuario}}</span>
+            <div class="title-count">usuarios</div>
+        </div>
+    </div>
+    
+    
+</div>

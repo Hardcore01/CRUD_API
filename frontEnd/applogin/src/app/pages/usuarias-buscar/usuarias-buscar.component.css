@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.div-buscar-usuarios{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    padding-top: 70px; 
+    flex-direction: column;
+    background-color: #18142f;
+}
+.div-pading{
+    padding: 10px 25px;
+}
+.text-title{
+    font-size: 30px;
+}
+.shear-usuario{
+    width: 40%;
+}
+
+
+/* cambiar color oscuro a la tabla de productos.---------------------------------*/
+::ng-deep .dark-header-table .mat-mdc-header-cell {
+  background-color: #2c2c2c !important;
+  color: #ffffff !important;
+  font-weight: bold;
+  text-align: center;
+}
+::ng-deep .dark-header-table .mat-mdc-cell {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  text-align: center;
+}
+::ng-deep .dark-header-table .mat-mdc-row:hover .mat-mdc-cell {
+  background-color: #333333 !important;
+}
+
+/* --- Estilos paginador en modo oscuro --- */
+::ng-deep .mat-mdc-paginator {
+  background-color: #2f2f2f !important;
+  color: #ffffff !important;
+}
+
+::ng-deep .mat-mdc-paginator .mat-mdc-icon-button {
+  color: #ffffff !important;
+}
+
+::ng-deep .mat-mdc-paginator .mat-mdc-select-value {
+  color: #ffffff !important;
+}
+
+::ng-deep .mat-mdc-paginator .mat-mdc-select-arrow {
+  color: #ffffff !important;
+}
+
+
+
+
+/* --- Estilos oscuros para el buscador --- */
+::ng-deep .shear-usuario.mat-mdc-form-field {
+  background-color: #1e1e1e !important;
+  border-radius: 8px;
+}
+
+::ng-deep .shear-usuario .mat-mdc-text-field-wrapper {
+  background-color: #3d454f !important;
+  color: #ffffff !important;
+  border-radius: 8px;
+}
+
+::ng-deep .shear-usuario .mat-mdc-form-field-label {
+  color: #bbbbbb !important; /* color del label "Buscar" */
+}
+
+::ng-deep .shear-usuario input.mat-mdc-input-element {
+  color: #ffffff !important; /* texto que escribes */
+}
+
+::ng-deep .shear-usuario .mat-mdc-form-field-subscript-wrapper {
+  color: #aaaaaa !important; /* mensajes de error o hint */
+}
+::ng-deep .shear-usuario .mdc-floating-label {
+  color: #ffffff !important;
+}
+
+::ng-deep .shear-usuario .mdc-floating-label--float-above {
+  color: #ffffff !important;
+}
+.shear-usuario input::placeholder {
+  color: #a4a3a3; 
+}
+/* Quitar espacio extra debajo del buscador */
+::ng-deep .shear-usuario .mat-mdc-form-field-subscript-wrapper {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}

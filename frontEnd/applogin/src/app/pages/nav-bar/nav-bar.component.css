@@ -1,0 +1,52 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-bar{
+  background-color: #4e4335;
+  height: 10vh;
+  width: 100%;
+}
+
+.logo{
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+} 
+.btn{
+  background-color: #1f1f1f;
+  padding: 3px 7px;
+  color: #b0b0b0;
+}
+.btn-sesion{
+  background-color: #c23939;
+  color: #d4d0d0;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+.nav-bar-btn{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.name{
+  color: white;
+}
+@media (max-width: 767.98px) {
+  .navbar-collapse {
+    background-color: darkslategray; /* Solo visible en móviles */
+    padding: 10px;
+  }
+  
+  .navbar-nav .nav-link,
+  .navbar-nav .btn {
+    display: block;        /* cada opción ocupa toda la línea */
+    margin: 5px 0;         /* separación entre botones */
+    text-align: center;
+  }
+}
+
+

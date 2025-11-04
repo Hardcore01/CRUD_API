@@ -1,0 +1,40 @@
+
+<div class="bgnCrearProducto">
+
+    <h2 class="title">{{titulo}}</h2>
+    
+    <form (submit)="guardarCambio()" [formGroup]="form" class="formProducto">
+        
+        <mat-form-field appearance="outline" >
+            <mat-label>Nombre</mat-label>
+            <input formControlName="nombre"  matInput class="input-custom">
+        </mat-form-field>
+<!--
+    <mat-form-field appearance="outline" class="lalbelform">
+        <mat-label>Seleccione Casa Medica</mat-label>
+        <mat-select formControlName="id_casaMedica">
+            <mat-option *ng="let casa of casasMedicas" [value]="casa.id_casaMedica">
+                {{casa.nombreCasa}}
+            </mat-option>
+        </mat-select>
+    </mat-form-field>
+-->
+        <mat-form-field appearance="outline">
+            <mat-label>marca</mat-label>
+            <input formControlName="marca"  matInput>
+        </mat-form-field>
+        
+        <mat-form-field appearance="outline">
+            <mat-label>Precio</mat-label>
+            <input formControlName="precio"  matInput>
+        </mat-form-field>
+        
+        <div class="formBotns">
+            <button  mat-flat-button color="primary" type="submit" class="btnGardar"> {{modoEdicion? 'EDITAR':'GUARDAR'}}</button>
+            <button mat-flat-button routerLink="/inicio" color="warn" class="btnCancelar">Cancelar</button>
+        </div>
+        
+    </form>
+    
+    
+</div>

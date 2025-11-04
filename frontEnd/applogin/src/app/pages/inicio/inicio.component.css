@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-inicio{
+  background-color:#191b18;
+  padding: 90px 0px 40px 0px ; 
+
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.title{
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+.title-bienvenida{
+  font-size: 35px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: white;
+}
+.name-empresa{
+  font-size: 50px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+  color: rgb(38, 38, 243);
+  
+}
+.name{
+  font-size: 50px;
+  color: #18a316;
+}
+.inicio-bienvenida{
+  height: 20vh;
+  width: 100%;
+  background-color: #191b18;
+}
+.inicio-productos,.acciones-inicio{
+  display: grid;
+  place-items: center;
+  grid-auto-flow: column;
+  height: 40vh;
+  width: 100%;
+}
+.acciones-inicio{
+ background-color:#191b18 ;
+}
+.inicio-productos{
+  background-color: #191b18;
+
+}
+
+.card{
+  width: 250px;
+  height: 90px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #454545;
+  color: #e3e5e2;
+  text-transform: uppercase;
+  gap: 0.5rem;
+  cursor: pointer;
+  border: solid #92a246 2px;
+}
+.icon-card{
+  width: 60px;
+  height: 100%;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  font-weight: bolder;
+  color: #1f1f1f;
+}
+.cantidad-card{
+  font-size: 40px;
+  font-weight: bolder;
+  color: #b0b0b0;
+}
+.title-card{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-transform: uppercase;
+  font-weight: bolder;
+}
+.title{
+  font-size: 20px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+}
+.title-count{
+  font-size: 20px;
+  font-weight: bolder;
+}

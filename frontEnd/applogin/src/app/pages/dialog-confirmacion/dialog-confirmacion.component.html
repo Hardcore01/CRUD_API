@@ -1,0 +1,12 @@
+<div class="dialog-confirmacion">
+
+  <h2 mat-dialog-title> ¿Estas seguro?</h2>
+  <mat-dialog-content>¿Deseas eliminar ? <strong>{{data.nombre}}</strong> </mat-dialog-content>
+  <mat-dialog-actions align="end">
+    <div class="button-container">
+      <button mat-button matButton="filled" class="btn-edit" (click)="onNoClick()">Cancelar</button>
+      <button mat-button matButton="filled" class="btn-delete" (click)="onYesClick()">Eliminar</button >
+      </div>
+  </mat-dialog-actions>
+  
+</div>

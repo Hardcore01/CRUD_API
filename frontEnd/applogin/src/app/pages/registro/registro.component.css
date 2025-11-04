@@ -1,0 +1,45 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.padding-top-navbar {
+  height: 100vh;
+  padding-top: 63px; 
+  background-color:#18142f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title-user{
+  color: white;
+}
+.card-crear-usuario{
+  width: 500px;
+  height: auto;
+  display: flex;
+  background-color:#40414c !important;
+  border: 2px solid #344dbf;
+}
+.form-crear-usuario{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input{
+  width: 100%;
+}
+
+.flex{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.flex > button{
+  padding: 7px;
+}
+.color-btn{
+  background-color: #2e9e3b !important;
+  color: white !important;
+}
